@@ -1,0 +1,33 @@
+{
+    "name":  "KershVRC.Udonadmin.Editor",
+    "rootNamespace":  "KershVRC.Udonadmin.Editor",
+    "references":  [
+                       "KershVRC.Udonadmin",
+                       "VRC.SDK3",
+                       "VRC.SDK3.Editor",
+                       "VRC.SDKBase",
+                       "VRC.SDKBase.Editor",
+                       "VRC.Udon",
+                       "UdonSharp.Runtime",
+                       "UdonSharp.Editor"
+                   ],
+    "includePlatforms":  [
+                             "Editor"
+                         ],
+    "excludePlatforms":  [
+
+                         ],
+    "allowUnsafeCode":  false,
+    "overrideReferences":  false,
+    "precompiledReferences":  [
+
+                              ],
+    "autoReferenced":  true,
+    "defineConstraints":  [
+
+                          ],
+    "versionDefines":  [
+
+                       ],
+    "noEngineReferences":  false
+}
