@@ -34,7 +34,7 @@ public static class UdonAdminUIBuilder
     static GameObject[] listRowGOs;
     static Text[] listRowTexts;
 
-    [MenuItem("Tools/Udon Admin System/Create UI Prefab")]
+    [MenuItem("Tools/KershVRC/Udon Admin System/Create UI Prefab")]
     static void Create()
     {
         font = Resources.GetBuiltinResource<Font>("LegacyRuntime.ttf");
@@ -279,7 +279,7 @@ public static class UdonAdminUIBuilder
         Debug.Log("Udon Admin System prefab created at " + path + ". In the scene: fill in the tier name lists and assign the Jail Point, Admin Room Point, VIP Room Point, Staff Spawn Point and Noclip Roots.");
     }
 
-    [MenuItem("Tools/Udon Admin System/Assign Scene Pickups")]
+    [MenuItem("Tools/KershVRC/Udon Admin System/Assign Scene Pickups")]
     static void AssignPickups()
     {
         UdonAdminSystem admin = Object.FindObjectOfType<UdonAdminSystem>();
@@ -305,7 +305,7 @@ public static class UdonAdminUIBuilder
 
     // Select the GameObjects that hold your world's solid geometry (floors, walls, props) in the Hierarchy,
     // then run this. Noclip switches off the solid colliders under them for the player using it.
-    [MenuItem("Tools/Udon Admin System/Set Noclip Roots From Selection")]
+    [MenuItem("Tools/KershVRC/Udon Admin System/Set Noclip Roots From Selection")]
     static void SetNoclipRoots()
     {
         UdonAdminSystem admin = Object.FindObjectOfType<UdonAdminSystem>();
@@ -333,7 +333,7 @@ public static class UdonAdminUIBuilder
     // Select a DUPLICATE of the scene's AdminCanvas (e.g. one you placed on your handheld menu) and run this.
     // It plugs that copy's labels, sliders, inputs, lists and tier-gated buttons into the same UdonAdminSystem,
     // so both panels show and control the same state.
-    [MenuItem("Tools/Udon Admin System/Register Selected Panel Copy")]
+    [MenuItem("Tools/KershVRC/Udon Admin System/Register Selected Panel Copy")]
     static void RegisterPanelCopy()
     {
         GameObject copy = Selection.activeGameObject;
